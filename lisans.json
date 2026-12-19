@@ -1,9 +1,14 @@
 {
   "surum": 1,
-  "guncellendi": "2026-12-18",
+  "guncellendi": "2026-12-19",
   "kayitlar": [
     {
       "h": "891669f5544ad51b2ef34aef5e0fc9498dd1d01b380675d61382f30a3d118b18",
+      "aktif": true,
+      "bitis": ""
+    },
+    {
+      "h": "93c25ffc25eb69f54f1fcd105beb5c7f7039027f2e4348124b1792e41daa8ef2",
       "aktif": true,
       "bitis": ""
     }
